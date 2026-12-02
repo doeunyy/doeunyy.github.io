@@ -65,7 +65,9 @@
       "studyType": "Exchange",
       "startDate": "2022-08",
       "endDate": "2022-12",
-      "courses": ["Relevant coursework: Introduction to AI, Formal Language and Computability"]
+      "courses": [
+        "Relevant coursework: Introduction to AI, Formal Language and Computability"
+      ]
     }
   ],
   "research_experience": [
@@ -101,10 +103,17 @@
   "publications": [
     {
       "name": "Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity",
-      "publisher": "Under review",
+      "publisher": "bioRxiv preprint · Manuscript under review at Nature Communications",
+      "releaseDate": "2026",
+      "url": "https://doi.org/10.64898/2026.11.29.770000",
+      "summary": "Zeng, B., Yang, N., Wang, S., Choi, J. W., Kim, D., Liu, B., Baker, D., Yu, B., & Liu, R."
+    },
+    {
+      "name": "Immunogenicity-aware profiling and redesign of de novo protein binders",
+      "publisher": "Preprint submitted to bioRxiv",
       "releaseDate": "2026",
       "url": "",
-      "summary": "Zeng, B.*, Yang, N.*, Wang, S.*, Choi, J. W., Kim, D., Liu, B., Baker, D., Yu, B.†, & Liu, R.† (*Equal contribution; †Co-corresponding authors)"
+      "summary": "Zeng, B.†, Tang, P.†, Kim, D.†, Choi, J. W.‡, Pan, X.‡, Hong, J. H., Liu, L.*, & Liu, R.* (†Co-first authors; ‡Co-second authors; *Corresponding authors)"
     },
     {
       "name": "Layer-Adaptive Quantization on Diffusion Models using Fisher Information",
@@ -298,7 +307,11 @@
     {
       "name": "Programming",
       "icon": "fa-solid fa-code",
-      "keywords": ["Python", "JavaScript / TypeScript", "SQL"]
+      "keywords": [
+        "Python",
+        "JavaScript / TypeScript",
+        "SQL"
+      ]
     },
     {
       "name": "AI / ML",
@@ -316,12 +329,29 @@
     {
       "name": "LLM Systems & Agents",
       "icon": "fa-solid fa-robot",
-      "keywords": ["LangGraph", "LangChain", "MCP / FastMCP", "Retrieval-Augmented Generation", "Tool calling", "Prompt engineering", "RAGAS"]
+      "keywords": [
+        "LangGraph",
+        "LangChain",
+        "MCP / FastMCP",
+        "Retrieval-Augmented Generation",
+        "Tool calling",
+        "Prompt engineering",
+        "RAGAS"
+      ]
     },
     {
       "name": "Backend & Web",
       "icon": "fa-solid fa-server",
-      "keywords": ["FastAPI", "Django", "Node.js / Express", "React Native", "Gradio", "RabbitMQ", "REST APIs", "Server-Sent Events"]
+      "keywords": [
+        "FastAPI",
+        "Django",
+        "Node.js / Express",
+        "React Native",
+        "Gradio",
+        "RabbitMQ",
+        "REST APIs",
+        "Server-Sent Events"
+      ]
     },
     {
       "name": "Cloud & DevOps",
@@ -338,7 +368,15 @@
     {
       "name": "Data & Storage",
       "icon": "fa-solid fa-database",
-      "keywords": ["MongoDB", "MySQL", "SQLite", "Firestore", "Chroma", "NumPy / Pandas", "Tableau"]
+      "keywords": [
+        "MongoDB",
+        "MySQL",
+        "SQLite",
+        "Firestore",
+        "Chroma",
+        "NumPy / Pandas",
+        "Tableau"
+      ]
     }
   ],
   "languages": [],
