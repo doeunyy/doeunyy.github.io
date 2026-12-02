@@ -207,7 +207,11 @@
       "startDate": "2026-10",
       "endDate": "Present",
       "summary": "",
-      "highlights": []
+      "highlights": [
+        "Develop and optimize ML pipelines for an AI platform that forecasts crowd movement and operational demand in large venues.",
+        "Collected and validated public datasets, diagnosed training pipeline failures, and improved asynchronous training and simulation data ingestion.",
+        "Integrating additional datasets and retraining models to improve system scalability and production readiness."
+      ]
     },
     {
       "name": "RainbirdGEO",
@@ -245,7 +249,7 @@
       "highlights": []
     },
     {
-      "organization": "Neulhaerang School - Inter-University Volunteering Org. (Ewha Womans Univ. & SNU)",
+      "organization": "Ewha Womans University & Seoul National University",
       "location": "",
       "position": "Volunteer Tutor",
       "url": "",
@@ -256,6 +260,13 @@
     }
   ],
   "awards": [
+    {
+      "title": "Summa Cum Laude",
+      "date": "2025",
+      "awarder": "Ewha Womans University",
+      "url": "",
+      "summary": "Graduated top 4% of class with a GPA of 4.21 / 4.3."
+    },
     {
       "title": "Individual Best Award",
       "date": "2025",
