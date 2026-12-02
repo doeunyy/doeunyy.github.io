@@ -98,12 +98,13 @@
       ]
     }
   ],
-  "publications": [
+  "preprints": [
     {
       "name": "Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity",
-      "publisher": "bioRxiv preprint · Manuscript under review at Nature Communications",
+      "publisher": "bioRxiv preprint",
       "releaseDate": "2026",
       "url": "https://doi.org/10.64898/2026.11.29.770000",
+      "note": "Manuscript under review at Nature Communications",
       "summary": "Zeng, B., Yang, N., Wang, S., Choi, J. W., Kim, D., Liu, B., Baker, D., Yu, B., & Liu, R."
     },
     {
@@ -111,8 +112,11 @@
       "publisher": "Preprint submitted to bioRxiv",
       "releaseDate": "2026",
       "url": "",
+      "note": "",
       "summary": "Zeng, B.†, Tang, P.†, Kim, D.†, Choi, J. W.‡, Pan, X.‡, Hong, J. H., Liu, L.*, & Liu, R.* (†Co-first authors; ‡Co-second authors; *Corresponding authors)"
-    },
+    }
+  ],
+  "publications": [
     {
       "name": "Layer-Adaptive Quantization on Diffusion Models using Fisher Information",
       "publisher": "2024 Symposium of the Institute of Electronics and Information Engineers, Seoul, South Korea",
